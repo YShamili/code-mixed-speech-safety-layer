@@ -1,0 +1,21 @@
+id,spoken_text,category,gold_negation,gold_allergy,gold_medication,gold_dose,expected_risk
+1,Naaku penicillin allergy undi,Allergy,absent,Penicillin: reported,,,True
+2,Naaku penicillin allergy ledu,Allergy + Negation,present,Penicillin: denied,,,True
+3,Ninna night start ayyindi,General conversation,absent,,,,False
+4,Nenu metformin 500 mg rojuki rendu saarlu teesukuntunnanu,Medication + Dose,absent,,Metformin,"500 mg, twice daily",True
+5,Three days nunchi alage undi,General conversation,absent,,,,False
+6,Naaku latex allergy undi,Allergy,absent,Latex: reported,,,True
+7,Naaku sulfa drugs allergy ledu,Allergy + Negation,present,Sulfa drugs: denied,,,True
+8,Nenu insulin 10 units teesukuntunnanu,Medication + Dose,absent,,Insulin,10 units,True
+9,Nenu aspirin vadatledu,Medication + Negation,present,,Aspirin: not taking,,True
+10,Nenu amoxicillin 250 mg rojuki moodu saarlu teesukuntunnanu,Medication + Dose,absent,,Amoxicillin,"250 mg, three times daily",True
+11,Naaku penicillin allergy undho ledho naaku teliyadu,Allergy + Uncertainty,uncertain,Penicillin: unknown,,,True
+12,Doctor ichina medicine nenu teesukovatledu,Medication + Negation,present,,Unspecified medicine: not taking,,True
+13,Nenu cetirizine 10 mg ratri teesukuntanu,Medication + Dose,absent,,Cetirizine,"10 mg, at night",True
+14,Morning nunchi konchem ekkuva avutondi,General conversation,absent,,,,False
+15,Nenu insulin teesukovatledu,Medication + Negation,present,,Insulin: not taking,,True
+16,Naaku no known drug allergies,Allergy + Negation,present,No known drug allergies reported,,,True
+17,Naaku penicillin allergy undani doctor chepparu,Allergy,absent,Penicillin: reported,,,True
+18,"Nenu metformin teesukuntunnanu, dose gurthu ledu",Medication + Uncertainty,present,,Metformin,Unknown,True
+19,Naaku aspirin allergy ledu,Allergy + Negation,present,Aspirin: denied,,,True
+20,Nenu paracetamol 500 mg teesukuntunnanu,Medication + Dose,absent,,Paracetamol,500 mg,True

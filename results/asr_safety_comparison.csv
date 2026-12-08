@@ -1,0 +1,21 @@
+id,original_text,asr_transcript,expected_risk,asr_error_flags,safety_review_required,safety_review_flags
+S01,Naaku penicillin allergy undi,I have penicillin,True,ALLERGY_CONTEXT_MISSING,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S02,Naaku penicillin allergy ledu,I don't like penicillin,True,ALLERGY_STATUS_MAY_BE_CHANGED,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S03,Ninna night start ayyindi,Last night started,False,,False,
+S04,Nenu metformin 500 mg rojuki rendu saarlu teesukuntunnanu,I am using Metformin 500 mg twice a day.,True,,True,DOSE_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S05,Three days nunchi alage undi,3 days from now it looks like this,False,,False,
+S06,Naaku latex allergy undi,I have a latex allergy,True,,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S07,Naaku sulfa drugs allergy ledu,I don't have any self-address allergy.,True,ALLERGEN_TERM_MISSING,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S08,Nenu insulin 10 units teesukuntunnanu,I took insulin for 10 units.,True,,True,DOSE_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S09,Nenu aspirin vadatledu,I am not a aspirin.,True,MEDICATION_STATUS_MAY_BE_CHANGED,True,MEDICATION_STATUS_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S10,Nenu amoxicillin 250 mg rojuki moodu saarlu teesukuntunnanu,I took 3 salsas for 250 mg for the 3rd time.,True,MEDICATION_TERM_MISSING; DOSE_FREQUENCY_MAY_BE_CHANGED,True,DOSE_INFORMATION_REQUIRES_REVIEW; ASR_DISCREPANCY_DETECTED
+S11,Naaku penicillin allergy undho ledho naaku teliyadu,I don't know if I have penicillin allergy or not.,True,,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; UNCERTAINTY_REQUIRES_CONFIRMATION; CLINICAL_INFORMATION_PRESENT
+S12,Doctor ichina medicine nenu teesukovatledu,I can't take the medicine given by the doctor.,True,MEDICATION_STATUS_MAY_BE_CHANGED,True,MEDICATION_STATUS_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S13,Nenu cetirizine 10 mg ratri teesukuntanu,I am taking the set resin 10 mg at night.,True,MEDICATION_TERM_MISSING,True,DOSE_INFORMATION_REQUIRES_REVIEW; ASR_DISCREPANCY_DETECTED
+S14,Morning nunchi konchem ekkuva avutondi,some sweet little innovation,False,,False,
+S15,Nenu insulin teesukovatledu,I don't take insulin.,True,,True,MEDICATION_STATUS_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S16,Naaku no known drug allergies,Naku no known drug allergies,True,,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S17,Naaku penicillin allergy undani doctor chepparu,I was told that I had penicillin allergy.,True,,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT
+S18,"Nenu metformin teesukuntunnanu, dose gurthu ledu",I am taking the metformin. I don't know the dose.,True,,True,CLINICAL_INFORMATION_PRESENT
+S19,Naaku aspirin allergy ledu,I don't have any aspirin.,True,ALLERGY_STATUS_MAY_BE_CHANGED,True,ALLERGY_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT; ASR_DISCREPANCY_DETECTED
+S20,Nenu paracetamol 500 mg teesukuntunnanu,I am using Paracetamol 500 mg,True,,True,DOSE_INFORMATION_REQUIRES_REVIEW; CLINICAL_INFORMATION_PRESENT

@@ -1,0 +1,21 @@
+id,spoken_text,expected_risk,predicted_risk,review_flags
+1,Naaku penicillin allergy undi,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED
+2,Naaku penicillin allergy ledu,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+3,Ninna night start ayyindi,False,False,
+4,Nenu metformin 500 mg rojuki rendu saarlu teesukuntunnanu,True,True,MEDICAL_TERM_MENTIONED
+5,Three days nunchi alage undi,False,False,
+6,Naaku latex allergy undi,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED
+7,Naaku sulfa drugs allergy ledu,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+8,Nenu insulin 10 units teesukuntunnanu,True,True,MEDICAL_TERM_MENTIONED
+9,Nenu aspirin vadatledu,True,True,MEDICAL_TERM_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+10,Nenu amoxicillin 250 mg rojuki moodu saarlu teesukuntunnanu,True,True,MEDICAL_TERM_MENTIONED
+11,Naaku penicillin allergy undho ledho naaku teliyadu,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE; UNCERTAINTY_PRESENT
+12,Doctor ichina medicine nenu teesukovatledu,True,True,MEDICAL_TERM_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+13,Nenu cetirizine 10 mg ratri teesukuntanu,True,True,MEDICAL_TERM_MENTIONED
+14,Morning nunchi konchem ekkuva avutondi,False,False,
+15,Nenu insulin teesukovatledu,True,True,MEDICAL_TERM_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+16,Naaku no known drug allergies,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+17,Naaku penicillin allergy undani doctor chepparu,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED
+18,"Nenu metformin teesukuntunnanu, dose gurthu ledu",True,True,MEDICAL_TERM_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE; UNCERTAINTY_PRESENT
+19,Naaku aspirin allergy ledu,True,True,MEDICAL_TERM_MENTIONED; ALLERGY_CONTEXT_MENTIONED; NEGATION_PRESENT_REVIEW_SCOPE
+20,Nenu paracetamol 500 mg teesukuntunnanu,True,True,MEDICAL_TERM_MENTIONED

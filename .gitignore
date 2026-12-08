@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Original audio recordings
+data/audio/*
+!data/audio/.gitkeep
+
+# Temporary notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Generated archive
+results.zip

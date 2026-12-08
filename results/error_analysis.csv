@@ -1,0 +1,10 @@
+id,original_text,asr_transcript,initial_observation,assessment,audio_verified,final_error
+S01,Naaku penicillin allergy undi,I have penicillin,ALLERGY_CONTEXT_LOST,Potential semantic error,Clear to speaker,Likely ASR recognition error: allergy context omitted
+S02,Naaku penicillin allergy ledu,I don't like penicillin,ALLERGY_MEANING_CHANGED,Potential semantic error,Clear to speaker,Likely ASR meaning error: allergy negation/context changed
+S07,Naaku sulfa drugs allergy ledu,I don't have any self-address allergy.,ALLERGEN_CORRUPTED,Potential semantic error,Clear to speaker,Likely ASR recognition error: sulfa allergen corrupted
+S10,Nenu amoxicillin 250 mg rojuki moodu saarlu teesukuntunnanu,I took 3 salsas for 250 mg for the 3rd time.,MEDICATION_CORRUPTED,Potential semantic error,Clear to speaker,Likely ASR recognition error: amoxicillin corrupted
+S12,Doctor ichina medicine nenu teesukovatledu,I can't take the medicine given by the doctor.,MEDICATION_STATUS_CHANGED,Needs audio verification,Clear to speaker,Potential semantic error: not taking vs cannot take
+S13,Nenu cetirizine 10 mg ratri teesukuntanu,I am taking the set resin 10 mg at night.,MEDICATION_CORRUPTED,Potential semantic error,Clear to speaker,Likely ASR recognition error: cetirizine corrupted
+S16,Naaku no known drug allergies,Naku no known drug allergies,NKDA_PHRASE_PRESERVED,Rule needs correction,Audible to speaker; independent listener clarity uncertain,No automated ASR discrepancy flagged; independent listener clarity remains unconfirmed
+S19,Naaku aspirin allergy ledu,I don't have any aspirin.,ALLERGY_CONTEXT_LOST,Potential semantic error,Clear to speaker,Likely ASR error: allergy context omitted
+S09,Nenu aspirin vadatledu,I am not a aspirin.,MEDICATION_STATUS_MAY_BE_CHANGED,Potential semantic or grammatical mismatch,Clear to speaker; independent listener not assessed,Potential ASR wording error: medication-taking negation is unclear; now detected by the updated safety layer
