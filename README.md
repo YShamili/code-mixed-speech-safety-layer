@@ -189,6 +189,7 @@ The experiment does not establish real-world clinical accuracy or the ability to
 - A patient-confirmation step using neutral questions and simulated responses is a possible future extension, not an implemented feature.
 - The recordings are synthetic rather than real patient conversations. No real patient data was used. Whisper Small was run in a Kaggle GPU notebook rather than through a hosted speech-recognition API.
 - The system only flags text for human review. It does not provide medical advice or diagnosis.
+- Audio recordings were made by me and are not included in this repository
 
 ## 13. Project Structure
 
