@@ -277,7 +277,7 @@ Possible directions for further research include:
 8. Evaluating different ASR models and transcription configurations.
 9. Exploring lightweight NLP or language-model-based verification.
 10. Conducting appropriate privacy, safety and clinical reviews before real-world deployment.
-11. Explore camera-based input so that deaf users can sign naturally instead of typing , and apply the same kind of verification checks to the resulting text.
+11. Explore camera-based input so that deaf users can sign naturally instead of typing, and apply the same kind of verification checks to the resulting text. (Idea only; not part of this pilot.)
 
 ## 17. Conclusion
 
